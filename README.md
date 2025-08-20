@@ -1,6 +1,10 @@
 v 1 - just laying down the groundwork, and try to separate things that can be separated
 so we can focus on one aspect at a time while building stuff.
 
+Running this requires a working seed_robotics robot hand with the node(s)
+all running. I think we can change things in utils.py to eventually try with other
+robot hands.
+
 
 
 ---
