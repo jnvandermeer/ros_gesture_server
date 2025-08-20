@@ -1,0 +1,30 @@
+[
+    {
+      "r_w_rotation": { "position": 2000, "speed": 100, "stiffness": 4 },
+      "r_w_adduction": { "position": 2000, "speed": 100, "stiffness": 4 },
+      "r_w_flexion": { "position": 2000, "speed": 100, "stiffness": 4 },
+      "r_th_adduction": { "position": 100, "speed": 100, "stiffness": 4 },
+      "r_th_flexion": { "position": 100, "speed": 100, "stiffness": 4 },
+      "r_ix_flexion": { "position": 100, "speed": 100, "stiffness": 4 },
+      "r_middle_flexion": { "position": 100, "speed": 100, "stiffness": 4 },
+      "r_ring_ltl_flexion": { "position": 100, "speed": 100, "stiffness": 4 },
+      "condition": [
+        { "type": "external", "name": "stop", "next": -1 },
+        { "type": "delay", "value": 2.0, "next": 1 }
+      ]
+    },
+    {
+      "r_w_rotation": { "position": 2000, "speed": 0, "stiffness": 1 },
+      "r_w_adduction": { "position": 2000, "speed": 0, "stiffness": 1 },
+      "r_w_flexion": { "position": 2000, "speed": 0, "stiffness": 1 },
+      "r_th_adduction": { "position": 100, "speed": 0, "stiffness": 1 },
+      "r_th_flexion": { "position": 100, "speed": 0, "stiffness": 1 },
+      "r_ix_flexion": { "position": 100, "speed": 0, "stiffness": 1 },
+      "r_middle_flexion": { "position": 100, "speed": 0, "stiffness": 1 },
+      "r_ring_ltl_flexion": { "position": 100, "speed": 0, "stiffness": 1 },
+      "condition": [
+        { "type": "external", "name": "stop", "next": -1 },
+        { "type": "delay", "value": 0.6, "next": -1 }
+      ]
+    }
+  ]

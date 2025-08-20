@@ -1,0 +1,9 @@
+<launch>
+  <node
+    pkg="gesture_control"
+    type="gesture_node.py"
+    name="gesture_executor"
+    output="screen"
+    cwd="node" />
+</launch>
+

@@ -1,0 +1,13 @@
+[
+  {
+    "r_w_rotation": { "position": 2000, "speed": 20, "stiffness": 3 },
+    "r_w_adduction": { "position": 2000, "speed": 20, "stiffness": 3 },
+    "r_w_flexion": { "position": 2000, "speed": 20, "stiffness": 3 },
+    "r_th_adduction": { "position": 3200, "speed": 30, "stiffness": 5 },
+    "r_th_flexion": { "position": 3400, "speed": 30, "stiffness": 5 },
+    "r_ix_flexion": { "position": 3500, "speed": 30, "stiffness": 5 },
+    "r_middle_flexion": { "position": 3500, "speed": 30, "stiffness": 5 },
+    "r_ring_ltl_flexion": { "position": 3500, "speed": 30, "stiffness": 5 },
+    "condition": { "type": "delay", "value": 1.0, "next": -1 }
+  }
+]

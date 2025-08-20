@@ -1,0 +1,9 @@
+# Request
+string keyword         # Name of the gesture file (without .json)
+string policy_name     # Optional: name of the policy to use
+
+---
+# Response
+bool success
+string message
+
